@@ -1,0 +1,1 @@
+Here is a list of all used Third party libraries and his original documentation.
